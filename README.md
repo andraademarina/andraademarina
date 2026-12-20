@@ -29,4 +29,4 @@ Atuo com gestão de portfólio e projetos, transformando dados de prazo, custo e
 ---
 
 ### 📫 Contato
-https://www.linkedin.com/in/marinaaandrade/
+[https://www.linkedin.com/in/marinaaandrade/]([https://github.com/andraademarina](https://www.linkedin.com/in/marinaaandrade/))
