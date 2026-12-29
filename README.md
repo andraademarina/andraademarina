@@ -1,16 +1,16 @@
 # Olá, eu sou a Marina Andrade 👋
 
-**PMO | Power BI | Gestão de projetos orientada a dados**
+**Analista de Planejamento e Projetos | Power BI**
 📍 Contagem - MG
 
-Atuo com gestão de portfólio e projetos, transformando dados de prazo, custo e esforço em painéis que apoiam a tomada de decisão de gestores e diretoria.
+Formada em Engenharia de Produção, com MBA em Gestão de Projetos. Tenho experiência em planejamento, acompanhamento de obras e projetos e gestão de workload. Aqui publico projetos de estudo em Power BI, com dados fictícios, voltados para PMO.
 
 ---
 
-### 🔎 O que eu faço
-- Estruturação de indicadores de projetos (prazo, custo, horas, desvios)
-- Dashboards executivos em **Power BI** (modelagem, DAX, storytelling com dados)
-- Acompanhamento de portfólio e reporte para a alta gestão
+### 🔎 O que você encontra aqui
+- Indicadores de projetos (prazo, custo, horas, desvios)
+- Dashboards em **Power BI** (Power Query, modelagem e DAX)
+- Análise de portfólio: riscos, atrasos e recomendações
 
 ### 🛠️ Ferramentas
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -29,4 +29,4 @@ Atuo com gestão de portfólio e projetos, transformando dados de prazo, custo e
 ---
 
 ### 📫 Contato
-[https://www.linkedin.com/in/marinaaandrade/]([https://github.com/andraademarina](https://www.linkedin.com/in/marinaaandrade/))
+[linkedin.com/in/marinaaandrade](https://www.linkedin.com/in/marinaaandrade/)
